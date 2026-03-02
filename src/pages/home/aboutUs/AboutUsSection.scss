@@ -1,0 +1,49 @@
+@use '../../../styles/variables' as *;
+
+.subsection.about-us-subsection {
+	position: relative;
+	overflow: hidden;
+	margin-bottom: $spacing-lg;
+
+	.subsection {
+		justify-content: space-between;
+	}
+
+	.group {
+		gap: $spacing-xs;
+	}
+
+	>*:not(.company-event-images) {
+		position: relative;
+		z-index: 2;
+	}
+
+	.company-event-images {
+		position: absolute;
+		inset: 0;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		gap: $spacing-sm;
+		z-index: 0;
+		opacity: 0.25;
+
+		img {
+			width: 100%;
+			object-fit: cover;
+			object-position: center top;
+			border-radius: 12px;
+		}
+	}
+}
+
+.about-us-text {
+
+	.group {
+		justify-content: space-between;
+
+		p {
+			width: 40%;
+		}
+	}
+}

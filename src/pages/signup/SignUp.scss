@@ -1,0 +1,26 @@
+@use '../../styles/variables' as *;
+
+.signup {
+	justify-content: center;
+	align-items: center;
+	min-height: 80vh;
+
+	.login-link {
+		text-align: center;
+
+		a {
+			background-color: $secondary;
+			color: $white;
+			text-decoration: none;
+			padding: $spacing-xs $spacing-sm;
+			margin-left: $spacing-xs;
+
+			transition: transform 0.2s ease-in-out;
+
+
+			&:hover {
+				transform: scale(1.05);
+			}
+		}
+	}
+}

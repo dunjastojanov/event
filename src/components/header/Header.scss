@@ -1,0 +1,58 @@
+@use '../../styles/variables' as *;
+
+header {
+	background-color: $primary;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: $spacing-sm $spacing-xl;
+
+	.logo {
+		img {
+			width: 40px;
+		}
+	}
+
+	nav {
+		display: flex;
+		gap: $spacing-sm;
+		align-items: center;
+
+		a {
+			color: $secondary;
+			text-decoration: none;
+			font-weight: 600;
+			font-size: $font-sm;
+
+			&.login-button {
+				background-color: $secondary;
+				color: $white;
+				padding: $spacing-xs $spacing-sm;
+				transition: transform 0.2s ease-in-out;
+
+				&:hover {
+					transform: scale(1.05);
+
+				}
+			}
+
+			&.active {
+				text-decoration: underline;
+			}
+		}
+	}
+}
+
+.logout-button {
+	background-color: $secondary;
+	color: $white;
+	padding: $spacing-xs $spacing-sm;
+	transition: transform 0.2s ease-in-out;
+	font-weight: 600;
+	font-size: $font-sm;
+
+	&:hover {
+		transform: scale(1.05);
+
+	}
+}

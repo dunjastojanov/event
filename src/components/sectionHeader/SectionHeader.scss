@@ -1,0 +1,51 @@
+@use '../../styles/variables' as *;
+
+div.section-header.subsection {
+	gap: 0;
+}
+
+.section-header {
+	overflow: hidden;
+
+	.underline {
+		overflow: hidden;
+		width: 100%;
+	}
+
+	.underline-bar {
+		transition: transform 1s ease-in-out;
+
+		&.primary {
+			background: $primary;
+			transform: translateX(-110%);
+			height: 16px;
+			width: 45%;
+		}
+
+		&.dark,
+		&.light {
+			height: 8px;
+			width: 50%;
+			transform: translateX(110%);
+		}
+
+		&.dark {
+			background: $secondary;
+		}
+
+		&.light {
+			background: $white;
+		}
+	}
+
+	&.in-view {
+		.underline-bar.primary {
+			transform: translateX(20%);
+		}
+
+		.underline-bar.dark,
+		.underline-bar.light {
+			transform: translateX(-20%);
+		}
+	}
+}

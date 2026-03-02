@@ -1,0 +1,14 @@
+@use '../../../styles/variables' as *;
+
+div.hero {
+	min-height: 72vh;
+	align-items: center;
+
+	h1 {
+		span.header-highlight {
+			color: $primary;
+			background-color: $secondary;
+			padding: 0 8px;
+		}
+	}
+}

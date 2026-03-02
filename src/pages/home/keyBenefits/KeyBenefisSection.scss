@@ -1,0 +1,10 @@
+@use '../../../styles/variables' as *;
+
+.benefits {
+	justify-content: space-between;
+}
+
+.bullets {
+	background-color: $secondary;
+	justify-content: space-between;
+}

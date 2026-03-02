@@ -1,0 +1,26 @@
+@use '../../styles/variables' as *;
+
+.footer {
+	background-color: $primary;
+	color: $secondary;
+	justify-content: space-between;
+
+	.footer-links {
+		a {
+			color: $secondary;
+			text-decoration: none;
+			font-weight: 600;
+			font-size: $font-sm;
+		}
+	}
+
+
+}
+
+.social {
+	a {
+		img {
+			width: 40px;
+		}
+	}
+}

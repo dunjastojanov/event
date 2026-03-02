@@ -1,0 +1,33 @@
+<svg width="76" height="100" viewBox="0 0 76 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.5">
+<rect x="10" y="4" width="62" height="92" rx="11" stroke="#8F979E" stroke-width="8" stroke-linejoin="round"/>
+<line x1="6" y1="46" x2="76" y2="46" stroke="#8F979E" stroke-width="8"/>
+<circle cx="21" cy="61" r="4" fill="#BFC4C8"/>
+<circle cx="21" cy="81" r="4" fill="#BFC4C8"/>
+<circle cx="21" cy="71" r="4" fill="#BFC4C8"/>
+<circle cx="61" cy="81" r="4" fill="#BFC4C8"/>
+<circle cx="61" cy="71" r="4" fill="#BFC4C8"/>
+<circle cx="51" cy="81" r="4" fill="#BFC4C8"/>
+<foreignObject x="39" y="59" width="24" height="24"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(4px);clip-path:url(#bgblur_0_1_154_clip_path);height:100%;width:100%"></div></foreignObject><circle data-figma-bg-blur-radius="8" cx="51" cy="71" r="4" fill="#95C11F"/>
+<circle cx="41" cy="81" r="4" fill="#BFC4C8"/>
+<circle cx="41" cy="71" r="4" fill="#BFC4C8"/>
+<circle cx="31" cy="81" r="4" fill="#BFC4C8"/>
+<circle cx="31" cy="71" r="4" fill="#BFC4C8"/>
+<circle cx="61" cy="61" r="4" fill="#BFC4C8"/>
+<circle cx="51" cy="61" r="4" fill="#BFC4C8"/>
+<circle cx="41" cy="61" r="4" fill="#BFC4C8"/>
+<circle cx="31" cy="61" r="4" fill="#BFC4C8"/>
+</g>
+<line x1="10.2417" x2="10.2417" y2="100" stroke="#F0F0F0" stroke-width="8"/>
+<path d="M8 100H0V97.1777C3.78017 94.4542 6.24219 90.0149 6.24219 85V15C6.24219 9.98489 3.78044 5.54476 0 2.82129V0H8V100Z" fill="#F0F0F0"/>
+<path d="M14.2413 85C14.2413 88.8658 17.3755 91.9997 21.2413 92H12.4835V80H14.2413V85Z" fill="#F0F0F0"/>
+<path d="M14.2413 15C14.2413 11.1342 17.3755 8.00026 21.2413 8H12.4835V20H14.2413V15Z" fill="#F0F0F0"/>
+<line x1="12.4835" y1="4" x2="49.1536" y2="4" stroke="#F0F0F0" stroke-width="8"/>
+<line x1="12.4835" y1="46" x2="39.791" y2="46" stroke="#F0F0F0" stroke-width="8"/>
+<line x1="12.4835" y1="96" x2="49.1536" y2="96" stroke="#F0F0F0" stroke-width="8"/>
+<path d="M50.8841 92C53.2008 96.3825 57.6249 99.4763 62.807 99.9375V100H49.1536V92H50.8841Z" fill="#F0F0F0"/>
+<path d="M50.8841 8C53.2008 3.61752 57.6249 0.523701 62.807 0.0625V0H49.1536V8H50.8841Z" fill="#F0F0F0"/>
+<defs>
+<clipPath id="bgblur_0_1_154_clip_path" transform="translate(-39 -59)"><circle cx="51" cy="71" r="4"/>
+</clipPath></defs>
+</svg>

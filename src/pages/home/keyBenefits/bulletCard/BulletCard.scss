@@ -1,0 +1,55 @@
+@use '../../../../styles/variables' as *;
+
+.card {
+	position: relative;
+	color: $white;
+	width: 30%;
+	padding: $spacing-md;
+	border-radius: 16px;
+	background-color: transparent;
+	overflow: hidden;
+
+	--b: 8px;
+	--c: #{$secondary-300};
+
+	background:
+		linear-gradient(var(--c), var(--c)) top right / 0 var(--b) no-repeat, // top
+		linear-gradient(var(--c), var(--c)) bottom right / var(--b) 0 no-repeat, // right
+		linear-gradient(var(--c), var(--c)) bottom left / 0 var(--b) no-repeat, // bottom
+		linear-gradient(var(--c), var(--c)) top left / var(--b) 0 no-repeat; // left
+
+	background-size:
+		0 var(--b),
+		var(--b) 0,
+		0 var(--b),
+		var(--b) 0;
+
+	transition:
+		background-size 0.3s ease-in-out,
+		background-color 0.4s ease-in-out;
+
+	transition-delay: 0s;
+
+	img {
+		margin: $spacing-md 0 $spacing-sm 0;
+		width: 40%;
+	}
+
+	h4 {
+		color: $secondary-300;
+		text-align: center;
+		width: 100%;
+	}
+
+	&:hover {
+		background-color: $secondary-500;
+
+		background-size:
+			100% var(--b), // top
+			var(--b) 100%, // right
+			100% var(--b), // bottom
+			var(--b) 100%; // left
+
+		transition-delay: 0s
+	}
+}
